@@ -1,0 +1,20 @@
+# Virtual environments & Python caches
+oct_env/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Data & generated outputs (keep repository code-only)
+*.dcm
+*.dicom
+*.html
+*.csv
+*.png
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+.DS_Store
+Thumbs.db
